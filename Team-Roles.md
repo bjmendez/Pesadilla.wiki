@@ -8,16 +8,16 @@ For our team we be utilizing a scrum approach. We will all be equal developers a
   * Controls are explained to the user.
   * Each level is a tower consisting of a series of floors.
 * Brandon Mendez - Role 2
- * User is able to control character using directional keyboard controls.
- * Player can control on screen character and move on screen with sprite animations.
- * Player reaches the end floor of a tower, defeats a boss-type enemy, and moves on to the next level.
+  * User is able to control character using directional keyboard controls.
+  * Player can control on screen character and move on screen with sprite animations.
+  * Player reaches the end floor of a tower, defeats a boss-type enemy, and moves on to the next level.
 * Sena Arman - Role 3
- * Floors contain enemy AI characters that attack the player.
- * Player can attack enemies and be attacked by enemies, player and enemies have at least one melee attack.
- * Sound for player attacks, enemy attacks, player being hit, enemy being hit, and background music.
+  * Floors contain enemy AI characters that attack the player.
+  * Player can attack enemies and be attacked by enemies, player and enemies have at least one melee attack.
+  * Sound for player attacks, enemy attacks, player being hit, enemy being hit, and background music.
 * Alexander Kaufmann - Role 4
- * Enemies die if they are hit enough times by player.
- * Player has health, health bar is on screen.
+  * Enemies die if they are hit enough times by player.
+  * Player has health, health bar is on screen.
 * Artuoro Torres - Role 5
- * Player can die if they are hit enough times and run out of health.
- * Levels can be generated procedurally. Will be generated as a series of rooms connected by corridors.
+  * Player can die if they are hit enough times and run out of health.
+  * Levels can be generated procedurally. Will be generated as a series of rooms connected by corridors.
