@@ -33,5 +33,8 @@ When escape is pressed, the pause menu appears, and allows the player to resume 
 
  **Quit Button:** when pressed quits the application
 
-# You Win Screen:
+# Win Screen:
+### Script dealing with "You Win Screen":
+**1. Player Script:** levelTracker variable, when player reaches a certain level our win scene is triggered!
+
 Very simple implementation.  When the levelTracker variable within our Player class reaches a value which is higher than the final level, we trigger our 'You Win!' scene.  Pressing space bar will return the user to the Start Menu scene.
