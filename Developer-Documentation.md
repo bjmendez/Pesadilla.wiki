@@ -39,3 +39,12 @@ The sprites folder holds all the sprites that we use for our game.
 
 ## Code structure
 
+### GameManager, BoardCreator, Room, Corridor 
+
+First, we have a GameManager file that all it does start when the game starts and then calls the boardcreator to setup.
+
+So the board creator class takes in variables for room number, width, height and corridor width, and height. According to the room number passed in it will create that number of room classes and then it will create one less than that number of corridors. The code starts by putting making a X by Y map which in our case is currently 150 x 150. 
+
+Then when it's starting to make rooms it will make the first room roughly in the middle and then for the next rooms it randomly chooses a direction and puts corridor in that direction and then puts a room at the end of the corridor and it continues this process until the room number is satisfied. 
+
+After the first room is plopped down then the player is spawned in the middle of the first room. After the first room when the other rooms are being made, we have a random number generator and every time a tile is placed for a room we give it a chance to spawn an enemy on top of it.
