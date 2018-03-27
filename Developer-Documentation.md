@@ -48,3 +48,5 @@ So the board creator class takes in variables for room number, width, height and
 Then when it's starting to make rooms it will make the first room roughly in the middle and then for the next rooms it randomly chooses a direction and puts corridor in that direction and then puts a room at the end of the corridor and it continues this process until the room number is satisfied. 
 
 After the first room is plopped down then the player is spawned in the middle of the first room. After the first room when the other rooms are being made, we have a random number generator and every time a tile is placed for a room we give it a chance to spawn an enemy on top of it.
+
+### Player
