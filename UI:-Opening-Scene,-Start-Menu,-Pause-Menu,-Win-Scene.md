@@ -6,7 +6,7 @@ Title Scene with title and flashing text prompting user to "press space to conti
 **2. Flashing Text Script:** Loops while changing the alpha (transparency) of any attacked text, it waits a given time frame before flipping it from either 0 or 1 (0 = transparent, 1 = opaque)
 ***
 # Start Menu/Scene:
-Basic menu containing buttons to start the game, view controls, change settings, or quit the game.
+Basic menu containing buttons to start the game, view controls, change settings, or quit the game. Also, has added text effects (described below) to enhance the feel of the game.
 ### Scripts dealing with the start menu:
 **1. Selected Text Script:** when the cursor highlights over a button the text flashes quickly. This occurs when the alpha is set to 0 (transparent) for an allotted time and then resets to 1 (visible/opaque)
 
@@ -23,7 +23,7 @@ Basic menu containing buttons to start the game, view controls, change settings,
  **Quit Button:** when pressed ends the game.
 ***
 # Pause Menu:
-When escape is pressed, the pause menu appears, and allows the player to resume the game or quit the game.
+When escape is pressed, the pause menu appears, and allows the player to either resume the game or quit the game.
 ### Script dealing with pause menu:
 **Pause Menu Script:** If the game is not already paused and escape is pressed then we pause the game, setting our static isPaused variable to true. In our Player script, if isPaused is true then our player cannot move. In addition, we set Time.timeScale = 0, which stops all animation of enemies and any other animated objects.
 
