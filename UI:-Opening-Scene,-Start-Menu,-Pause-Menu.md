@@ -29,7 +29,7 @@ When escape is pressed, the pause menu appears, and allows the player to resume 
 
 **Esc Key:** When escape is pressed our pause menu is set to active and we stop all animations of objects.
 
-**Resume Button:** (used OnClick()) when pressed it deactivates the pause menu, starts animations.
+**Resume Button:**  when pressed (using OnClick()) it deactivates the pause menu, starts animations.
 
  **Quit Button:** when pressed quits the application
 
