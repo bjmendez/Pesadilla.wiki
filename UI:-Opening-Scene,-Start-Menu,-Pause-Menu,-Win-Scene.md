@@ -27,6 +27,7 @@ When escape is pressed, the pause menu appears, and allows the player to resume 
 ### Script dealing with pause menu:
 **Pause Menu Script:** If the game is not already paused and escape is pressed then we pause the game, setting our static isPaused variable to true. In our Player script, if isPaused is true then our player cannot move. In addition, we set Time.timeScale = 0, which stops all animation of enemies and any other animated objects.
 
+
 **Esc Key:** When escape is pressed our pause menu is set to active and we stop all animations of objects.
 
 **Resume Button:**  when pressed (using OnClick()) it deactivates the pause menu, starts animations.
@@ -36,5 +37,6 @@ When escape is pressed, the pause menu appears, and allows the player to resume 
 # Win Screen:
 ### Script dealing with "You Win Screen":
 **Player Script:** levelTracker variable, when player reaches a certain level our win scene is triggered!
+
 
 Very simple implementation.  When the levelTracker variable within our Player class reaches a value which is higher than the final level, we trigger our 'You Win!' scene.  Pressing space bar will return the user to the Start Menu scene.
