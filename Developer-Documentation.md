@@ -11,6 +11,7 @@ If you're curious about the randomly generated levels then take a look at this v
 
 
 [Randomly generated levels](https://www.youtube.com/watch?v=wnoLaui3uO4&t=362s)
+
 ## Overview of folder structure
 Starting things off all our actual code is contained in Pesadilla/Assets/Pesadilla_data
 
@@ -34,3 +35,7 @@ The scripts folder is where all of our code is stored. Every single of C# file i
 ### Sprites
 
 The sprites folder holds all the sprites that we use for our game. 
+
+
+## Code structure
+
