@@ -73,3 +73,47 @@ We use triggers to set the animation the enemy should be using based on the dire
 
 ### Enemy2/Projectile
 Enemy2 is still currently in production.  Enemy2 is an agile, projectile based enemy type which shoots projectiles at the player while attempting to avoid the player getting close to them.  We have a separate class for Projectile which handles the Projectile object.  Our variables for Enemy2 include enemySpeed (how fast the enemy moves), stoppingDistance (how close the enemy gets to the player), retreatDistance (how close the player gets to the enemy before the enemy starts to retreat, aggroDistance (distance between enemy and player where enemy will aggro player), enemyHealth (enemy's health), timeBetweenShots and startTimeBetween shots (handle how frequently the enemy will shoot projectiles).  We use the same follow AI for Enemy2 as we did for Enemy1, with some slight modifications so the enemy functions differently.  The primary differences stem from the stoppingDistance/retreatDistance variables.  The Enemy2 class also instantiates the Projectile. The Projectile class fires a projectile object based on the player's position.  The projectile is destroyed when it reaches this position.
+
+
+## Opening Scene:
+Title Scene with title and flashing text prompting user to "press space to continue". When space is pressed it will load the start menu.
+###  Scripts dealing with the opening scene:
+**1. Start Screen Controller Script:** checks for space bar to be pressed, then it will load the start menu scene.
+
+**2. Flashing Text Script:** Loops while changing the alpha (transparency) of any attacked text, it waits a given time frame before flipping it from either 0 or 1 (0 = transparent, 1 = opaque)
+***
+## Start Menu/Scene:
+Basic menu containing buttons to start the game, view controls, change settings, or quit the game. Also, has added text effects (described below) to enhance the feel of the game.
+### Scripts dealing with the start menu:
+**1. Selected Text Script:** when the cursor highlights over a button the text flashes quickly. This occurs when the alpha is set to 0 (transparent) for an allotted time and then resets to 1 (visible/opaque)
+
+**2. Main Menu Script:** loads the game when start button is pressed, and ends game when quit button is pressed.
+
+ **Start Button:** when pressed loads the game
+ 
+**Controls Button:** When pressed sets the controls panel active and deactivates the start menu (used On Click() to activate and deactivate the varying menu)
+    This panel shows all of the controls needed to play the game
+
+ **Settings Button:**
+      Sets the settings panel as active (uses the same functionality as the controls button)
+
+ **Quit Button:** when pressed ends the game.
+***
+## Pause Menu:
+When escape is pressed, the pause menu appears, and allows the player to either resume the game or quit the game.
+### Script dealing with pause menu:
+**Pause Menu Script:** If the game is not already paused and escape is pressed then we pause the game, setting our static isPaused variable to true. In our Player script, if isPaused is true then our player cannot move. In addition, we set Time.timeScale = 0, which stops all animation of enemies and any other animated objects.
+
+
+**Esc Key:** When escape is pressed our pause menu is set to active and we stop all animations of objects.
+
+**Resume Button:**  when pressed (using OnClick()) it deactivates the pause menu, starts animations.
+
+ **Quit Button:** when pressed quits the application
+
+## Win Screen:
+### Script dealing with "You Win Screen":
+**Player Script:** levelTracker variable, when player reaches a certain level our win scene is triggered!
+
+
+Very simple implementation.  When the levelTracker variable within our Player class reaches a value which is higher than the final level, we trigger our 'You Win!' scene.  Pressing space bar will return the user to the Start Menu scene.
