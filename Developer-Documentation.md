@@ -50,3 +50,10 @@ Then when it's starting to make rooms it will make the first room roughly in the
 After the first room is plopped down then the player is spawned in the middle of the first room. After the first room when the other rooms are being made, we have a random number generator and every time a tile is placed for a room we give it a chance to spawn an enemy on top of it.
 
 ### Player
+The code for player is located in Player.cs. The player moves based on WASD input. 
+
+A lot of the player code is dealing with the animations in the various directions. Such as when Pressing the A key make sure the player is actually moving and play the walking left animation and sets the direction of player as left. That repeated for all the other directions. When a key is let up, say the 'A' key, the code checks that the player is not moving and plays the left idle animation and also sets the direction of player as left.
+
+More interesting is when the player presses the left mouse button which is the attack button. When pressed it stops the player from moving and plays the attack animation in whatever direction the player is facing. It then looks for any enemies that within roughly 2 blocks of that direction and deals damage to that enemy. 
+
+Lastly, the player checks for any triggers which in this case is the exit. When the player touches the exit if its a level it takes you to the boss room and if its a boss room it takes you to the next level. If its the last level then it displays a 'you win' screen when you go through the boss room.
