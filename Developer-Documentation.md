@@ -75,7 +75,7 @@ We use triggers to set the animation the enemy should be using based on the dire
 Enemy2 is still currently in production.  Enemy2 is an agile, projectile based enemy type which shoots projectiles at the player while attempting to avoid the player getting close to them.  We have a separate class for Projectile which handles the Projectile object.  Our variables for Enemy2 include enemySpeed (how fast the enemy moves), stoppingDistance (how close the enemy gets to the player), retreatDistance (how close the player gets to the enemy before the enemy starts to retreat, aggroDistance (distance between enemy and player where enemy will aggro player), enemyHealth (enemy's health), timeBetweenShots and startTimeBetween shots (handle how frequently the enemy will shoot projectiles).  We use the same follow AI for Enemy2 as we did for Enemy1, with some slight modifications so the enemy functions differently.  The primary differences stem from the stoppingDistance/retreatDistance variables.  The Enemy2 class also instantiates the Projectile. The Projectile class fires a projectile object based on the player's position.  The projectile is destroyed when it reaches this position.
 
 
-## Opening Scene:
+## Opening Scene (UI):
 Title Scene with title and flashing text prompting user to "press space to continue". When space is pressed it will load the start menu.
 ###  Scripts dealing with the opening scene:
 **1. Start Screen Controller Script:** checks for space bar to be pressed, then it will load the start menu scene.
