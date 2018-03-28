@@ -56,6 +56,8 @@ A lot of the player code is dealing with the animations in the various direction
 
 More interesting is when the player presses the left mouse button which is the attack button. When pressed it stops the player from moving and plays the attack animation in whatever direction the player is facing. It then looks for any enemies that within roughly 2 blocks of that direction and deals damage to that enemy. 
 
+The player also keeps track of its health through a  health variable which is displayed as a white bar in the top left corner of the screen. When the method TakeDamage() is called it lowers the players health and reduces the white health bar. If health reaches 0 the Game Over Scene is triggered.
+
 Lastly, the player checks for any triggers which in this case is the exit. When the player touches the exit if its a level it takes you to the boss room and if its a boss room it takes you to the next level. If its the last level then it displays a 'you win' screen when you go through the boss room.
 
 
