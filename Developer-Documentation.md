@@ -121,3 +121,9 @@ When escape is pressed, the pause menu appears, and allows the player to either 
 
 
 Very simple implementation.  When the levelTracker variable within our Player class reaches a value which is higher than the final level, we trigger our 'You Win!' scene.  Pressing space bar will return the user to the Start Menu scene.
+
+
+
+## Boss
+The boss is created in the BoardCreator.cs file and managed in Boss1.cs. The GameObject boss1 on line 28 in BoardCreator.cs is linked to the Boss1 Prefab in the inspector pane in Unity. The instantiate() function, a function that is part of the Unity Object class, uses this argument “boss1” to create the GameObject, a position – in this case “BossPos” created a couple of lines before – and a Quaternion. This Boss GameObject has the Boss1.cs as a component, in this case Boss1.cs manages the Boss GameObject. The Boss1 class in Boss1.cs first creates a couple of varialbes to hold: The Boss’s health, boss’s attack, position of the Player that its trying to attack and a few more. The start() function is the first thing to run when the script is ran by Unity, as a result the first thing the Boss GameObject does is find the Player its trying to attack (line 25), and the Boss’s animator, controls the animations the Boss displays. The NornalizeVext() function takes a Vector3 as an argument and returns a unit vector of the same type, it will be used when the boss is trying to find what direction it should take. The update() function updates, at every frame, the position of the Player, the direction the Boss should take and the animation the boss should display. The OnCollisionEnter2D() handles the instance when the Boss and the Player collide, and reduces the health of the Player. TakeDamage() and CheckDead() are borrowed from Player.cs, simply updates the Health status of the Boss and checks if its dead.
+
