@@ -27,17 +27,7 @@
 * The player-controlled character will "die", and the game will display a "Game Over" screen to the player.
 
 # Use Case 3: Going through a door puts you into a new level
-
-## Target:
-
-## Testing Procedure:
-
-## Expected Outcome:
+* As a player of Pesadilla, I will be able to navigate through the procedurally generated levels by using WASD to control the movement of the player character.  Each floor will contain a door sprite, when the player-controlled character sprite overlaps with the door sprite, the player will be placed in a new room.  If the player was on a floor, the door will take them to a boss room, if the player was in a boss room, the door will take them to a newly generated floor.
 
 # Use Case 4: Win Condition
-
-## Target:
-
-## Testing Procedure:
-
-## Expected Outcome:
+* As a player of Pesadilla, I will be able to beat the game and receive a "You Win!" screen on my display.  To accomplish this, I will move my character through a series of floors.  Each floor will have a door that will take me to a boss room and each boss room will have a door that takes me to a new floor.  For the Beta release.  After progressing through 3 floors and 3 boss rooms, I will see a "You win!" screen on my display.
