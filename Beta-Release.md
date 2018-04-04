@@ -1,4 +1,5 @@
 # Use Case 1: Killing an enemy
+As a player of Pesadilla
 
 ## Target:
 
