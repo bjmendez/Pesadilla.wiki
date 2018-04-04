@@ -28,7 +28,7 @@
 
 ## Expected Outcome:
 
-# Use Case 4: Menus
+# Use Case 4: Win Condition
 
 ## Target:
 
