@@ -1,4 +1,4 @@
-# Use Case 1:
+# Use Case 1: Killing an enemy
 
 ## Target:
 
@@ -6,7 +6,7 @@
 
 ## Expected Outcome:
 
-# Use Case 2:
+# Use Case 2: Player being killed by an enemy
 
 ## Target:
 
@@ -14,7 +14,7 @@
 
 ## Expected Outcome:
 
-# Use Case 3:
+# Use Case 3: Going through a door puts you into a new level
 
 ## Target:
 
@@ -22,7 +22,7 @@
 
 ## Expected Outcome:
 
-# Use Case 4:
+# Use Case 4: Menus
 
 ## Target:
 
