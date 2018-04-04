@@ -13,6 +13,7 @@
 * After following the testing procedure, the enemy sprite should have disappeared, and the player can then move on.
 
 # Use Case 2: Player being killed by an enemy
+* As a player of Pesadilla, my player-controlled character will be able to be killed by AI controlled enemies.  My player-controlled character has a health bar which is visible to the player, and the player-controlled character can lose health when attacked by enemies.  When the player-controlled character's health bar reaches zero, the player dies, and a "Game Over" screen is displayed.
 
 ## Target:
 
