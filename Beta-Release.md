@@ -16,10 +16,15 @@
 * As a player of Pesadilla, my player-controlled character will be able to be killed by AI controlled enemies.  My player-controlled character has a health bar which is visible to the player, and the player-controlled character can lose health when attacked by enemies.  When the player-controlled character's health bar reaches zero, the player dies, and a "Game Over" screen is displayed.
 
 ## Target:
+* The target is to be able to test for the ability of the player-controlled character to be able to interact with AI controlled enemy characters wherein the enemy characters have the ability to kill the player-controlled character.
 
 ## Testing Procedure:
+* When within the game world of Pesadilla, use the WASD keys on your keyboard to move the player sprite, and locate enemies.
+* When an enemy is found, move your player character towards the enemy.  Continue to move your player character toward the enemy so as to ensure the enemy hitbox is overlapping with the player hurtbox, thus causing the player character to take damage.
+* Continue this process until the health bar in top left of the screen is depleted.
 
 ## Expected Outcome:
+* The player-controlled character will "die", and the game will display a "Game Over" screen to the player.
 
 # Use Case 3: Going through a door puts you into a new level
 
